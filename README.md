@@ -43,7 +43,7 @@ Your identity and Team ID stay in your shell, never in the repository. The app a
 
 | Client | How |
 |---|---|
-| **Claude Code** (plugin) | `/plugin marketplace add 0xroots/imessage-mcp` then `/plugin install imessage-mcp@imessage-mcp` |
+| **Claude Code** (plugin) | `/plugin marketplace add 0xroots/imessage-mcp` then `/plugin install roots-local-messages-bridge@imessage-mcp` |
 | **Claude Code** (command) | `claude mcp add --scope user --transport stdio imessage-mcp -- /Applications/iMessageMCP.app/Contents/Helpers/messages-mcp "$HOME/Library/Containers/org.messageslocal.app/Data/tmp/messages-mcp.sock"` |
 | **Codex** (plugin) | `codex plugin marketplace add 0xroots/imessage-mcp` then `codex plugin add imessage-mcp@imessage-mcp` |
 | **Codex** (command) | `codex mcp add imessage-mcp -- /Applications/iMessageMCP.app/Contents/Helpers/messages-mcp "$HOME/Library/Containers/org.messageslocal.app/Data/tmp/messages-mcp.sock"` |

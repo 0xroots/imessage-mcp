@@ -1,7 +1,7 @@
 {
-  "name": "imessage-mcp",
-  "version": "0.2.0",
-  "description": "Read and search your Messages (iMessage/SMS) and send with confirmation, on macOS, without Full Disk Access. Requires the iMessage MCP app.",
+  "name": "roots-local-messages-bridge",
+  "version": "0.2.1",
+  "description": "Read and search authorized macOS Messages conversations and send with owner approval. Requires the companion app and does not require Full Disk Access.",
   "license": "MIT",
   "keywords": [
     "imessage",
@@ -15,7 +15,7 @@
     "name": "0xroots",
     "url": "https://github.com/0xroots"
   },
-  "displayName": "iMessage MCP for macOS (no Full Disk Access)",
+  "displayName": "Roots Local Messages Bridge",
   "icon": "./.claude-plugin/icon.png",
   "homepage": "https://github.com/0xroots/imessage-mcp",
   "repository": "https://github.com/0xroots/imessage-mcp",

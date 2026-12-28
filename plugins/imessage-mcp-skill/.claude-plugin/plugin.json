@@ -1,7 +1,7 @@
 {
   "name": "messages-no-fda-guide",
-  "version": "0.2.3",
-  "description": "Guidance for reading, searching and sending iMessage/SMS on macOS through the iMessage MCP app, which needs no Full Disk Access. The app and its MCP server are installed separately.",
+  "version": "0.2.4",
+  "description": "A standalone privacy and permissions guide for working with macOS Messages. It includes no MCP server or messaging tools.",
   "license": "MIT",
   "keywords": [
     "imessage",

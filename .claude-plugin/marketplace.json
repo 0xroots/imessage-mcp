@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "imessage-mcp",
+      "name": "roots-local-messages-bridge",
       "source": "./plugins/imessage-mcp",
       "description": "MCP server for your Messages on macOS. No Full Disk Access, no network, every connection and every sent message needs your approval.",
       "category": "productivity",
