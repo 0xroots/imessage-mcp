@@ -1,6 +1,6 @@
 {
   "name": "messages-no-fda-guide",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "A standalone privacy and permissions guide for working with macOS Messages. It includes no MCP server or messaging tools.",
   "license": "MIT",
   "keywords": [
