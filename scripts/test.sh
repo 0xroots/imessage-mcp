@@ -15,4 +15,5 @@ run writer "$S/Bridge/RevocableSocketWriter.swift" "$T/test_revocable_writer.swi
 run socket "$S/Bridge/LocalSocketIO.swift" "$T/test_local_socket_io.swift"
 run access "$S/Reader/AccessPolicy.swift" "$T/test_access_policy.swift"
 run attachments "$S/Reader/AttachmentLoader.swift" "$S/Reader/LocalMessageReader.swift" "$S/Reader/BodyDecoder.swift" "$S/Reader/SchemaOnlyProbe.swift" "$T/test_attachment_loader.swift"
+run search "$S/Reader/LocalMessageReader.swift" "$S/Reader/BodyDecoder.swift" "$S/Reader/SchemaOnlyProbe.swift" "$T/test_search_paging.swift"
 echo "All tests passed"
