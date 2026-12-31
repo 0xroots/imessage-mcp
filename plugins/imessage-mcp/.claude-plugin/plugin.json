@@ -1,6 +1,6 @@
 {
   "name": "roots-local-messages-bridge",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Read, search and summarize iMessage and SMS conversations in the Messages app on your Mac, open photos and PDFs from a chat, and send replies you approve. No Full Disk Access. Requires the free iMessage MCP app for macOS.",
   "license": "MIT",
   "keywords": [

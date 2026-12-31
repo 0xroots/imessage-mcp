@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "imessage-mcp",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Read, search and send iMessage, including photos and PDFs, on macOS without Full Disk Access. Requires the iMessage MCP app.",
   "author": {
     "name": "0xroots",
