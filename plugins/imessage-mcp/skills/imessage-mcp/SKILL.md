@@ -1,11 +1,21 @@
 ---
 name: imessage-mcp
-description: Use when the user asks to read, search, summarize or send iMessage/SMS on their Mac. Works through the iMessage MCP app, which needs no Full Disk Access and asks the owner to approve each connection and each sent message.
+description: Read, search, summarize and send iMessage and SMS text messages on the user's Mac. Use when the user asks what someone texted, wants to catch up on a chat or group chat, find a text, address or link in Messages, read a photo or PDF from a conversation, or draft and send a text. Works through the iMessage MCP app, which needs no Full Disk Access and asks the owner to approve each connection and each sent message.
 ---
 
 # iMessage MCP
 
 Use the `imessage-mcp` MCP tools to work with the user's Messages on macOS.
+
+## If the tools are missing
+
+The tools come from the iMessage MCP app for macOS. If they are not available or the server does not start, tell the user to:
+
+1. Install the app from https://github.com/0xroots/imessage-mcp/releases/latest or with `brew install --cask 0xroots/tap/imessage-mcp`.
+2. Open it, click **Allow Messages folder** and select `~/Library/Messages`.
+3. Press **Start AI bridge**, then start a new session.
+
+Do not install anything yourself unless the user asks you to.
 
 ## Before you call a tool
 

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="msvalidate.01" content="6F626E91AB7EB54EBFEE2A98D9592E33">
 <title>iMessage MCP for Claude Code and Codex: no Full Disk Access</title>
-<meta name="description" content="Let Claude Code, Codex or any MCP client read and send your Messages on macOS without Full Disk Access. Sandboxed, no network, you approve everything.">
+<meta name="description" content="Let Claude Code, Codex or any MCP client read, search and send iMessage and SMS on your Mac without Full Disk Access. You approve every connection and send.">
 <link rel="canonical" href="https://0xroots.github.io/imessage-mcp/">
 <meta name="theme-color" content="#08080f">
 <meta property="og:type" content="website">
@@ -102,13 +102,10 @@ footer{padding:30px 20px 50px;color:var(--dim);font-size:15px;border-top:1px sol
 
  <section aria-labelledby="install">
   <h2 id="install">Install</h2>
-  <p>You need macOS 13 or later and Xcode command line tools. A free Apple Development certificate is enough.</p>
-  <h3>1. Build and install the app</h3>
-<pre><code>git clone https://github.com/0xroots/imessage-mcp
-cd imessage-mcp
-export MSGLOCAL_SIGN_IDENTITY="Apple Development: Your Name (XXXXXXXXXX)"
-export MSGLOCAL_TEAM_ID="YOURTEAMID"
-./scripts/install.sh</code></pre>
+  <p>You need macOS 13 or later. The app is signed and notarized by Apple, so there is nothing to build.</p>
+  <h3>1. Install the app</h3>
+<pre><code>brew install --cask 0xroots/tap/imessage-mcp</code></pre>
+  <p>Or download the DMG from the <a href="https://github.com/0xroots/imessage-mcp/releases/latest">latest release</a>. To build it yourself, see the <a href="https://github.com/0xroots/imessage-mcp#install">README</a>.</p>
   <h3>2. Connect your AI tool</h3>
   <p><strong>Claude Code plugin</strong></p>
 <pre><code>/plugin marketplace add 0xroots/imessage-mcp
@@ -133,6 +130,17 @@ export MSGLOCAL_TEAM_ID="YOURTEAMID"
     <tr><td><code>send_message</code></td><td>Send one message after your on-screen confirmation</td></tr>
    </tbody>
   </table>
+ </section>
+
+ <section aria-labelledby="ask">
+  <h2 id="ask">What you can ask</h2>
+  <ul>
+   <li>What did I miss in the family group chat since Friday?</li>
+   <li>Find the text with the new office address.</li>
+   <li>Summarize my conversation with the contractor and list what I still owe them.</li>
+   <li>Read the PDF from that chat and tell me the due date.</li>
+   <li>Draft a reply and send it once I approve.</li>
+  </ul>
  </section>
 
  <section aria-labelledby="faq">

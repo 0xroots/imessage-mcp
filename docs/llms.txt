@@ -6,6 +6,10 @@ Key facts:
 - Does not require Full Disk Access: the owner picks ~/Library/Messages once; the app keeps a read-only, app-scoped bookmark. Verified on macOS 27.0.1 with real messages.
 - Runs a local Unix-socket bridge with owner-set limits (duration, message slots, requests per minute). Every connection needs owner approval.
 - send_message shows the exact recipient and text and sends only after the owner confirms. Delivery is not confirmed by the app.
+- Tools: list chats, read a chat, search message text by date and direction, messages since a date, read one photo or PDF, send one message to a phone number after confirmation.
+- Does not read video or audio, does not run on iPhone, Windows or Linux, and cannot decode some older message formats.
+- Install: `brew install --cask 0xroots/tap/imessage-mcp` or the signed and notarized DMG from the latest release.
+- Claude Code plugin name: Roots Local Messages Bridge (`roots-local-messages-bridge`).
 - Requires macOS 13 or later. License: MIT.
 
 ## Docs

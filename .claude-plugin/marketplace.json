@@ -1,6 +1,8 @@
 {
   "name": "imessage-mcp",
-  "owner": { "name": "iMessage MCP contributors" },
+  "owner": {
+    "name": "iMessage MCP contributors"
+  },
   "metadata": {
     "description": "Read and send iMessage/SMS from MCP clients on macOS without Full Disk Access. Local, sandboxed, owner-approved."
   },
@@ -8,9 +10,33 @@
     {
       "name": "roots-local-messages-bridge",
       "source": "./plugins/imessage-mcp",
-      "description": "MCP server for your Messages on macOS. No Full Disk Access, no network, every connection and every sent message needs your approval.",
+      "description": "Read, search and summarize iMessage and SMS conversations in the Messages app on your Mac, open photos and PDFs from a chat, and send replies you approve. No Full Disk Access. Requires the free iMessage MCP app for macOS.",
       "category": "productivity",
-      "keywords": ["imessage", "messages", "mcp", "macos", "privacy", "no-full-disk-access"]
+      "keywords": [
+        "imessage",
+        "sms",
+        "text-messages",
+        "apple-messages",
+        "messages",
+        "macos",
+        "mcp",
+        "privacy",
+        "no-full-disk-access"
+      ],
+      "tags": [
+        "imessage",
+        "sms",
+        "text-messages",
+        "apple-messages",
+        "messages",
+        "macos",
+        "mcp",
+        "privacy",
+        "no-full-disk-access"
+      ]
     }
-  ]
+  ],
+  "renames": {
+    "imessage-mcp": "roots-local-messages-bridge"
+  }
 }

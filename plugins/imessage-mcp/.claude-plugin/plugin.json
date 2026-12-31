@@ -1,13 +1,16 @@
 {
   "name": "roots-local-messages-bridge",
-  "version": "0.2.1",
-  "description": "Read and search authorized macOS Messages conversations and send with owner approval. Requires the companion app and does not require Full Disk Access.",
+  "version": "0.2.2",
+  "description": "Read, search and summarize iMessage and SMS conversations in the Messages app on your Mac, open photos and PDFs from a chat, and send replies you approve. No Full Disk Access. Requires the free iMessage MCP app for macOS.",
   "license": "MIT",
   "keywords": [
     "imessage",
+    "sms",
+    "text-messages",
+    "apple-messages",
     "messages",
-    "mcp",
     "macos",
+    "mcp",
     "privacy",
     "no-full-disk-access"
   ],
